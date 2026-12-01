@@ -17,3 +17,24 @@ Requires Windows 10/11 and Python 3.12. Extract the source, run `INSTALL.bat`, t
 
 The app uses a global keyboard hook while running and processes typing locally when enabled. It keeps a short typing context in memory and stores settings and personal vocabulary locally. It cannot reliably identify password fields: pause it before entering sensitive information. Tab can be intercepted when a completion is available. Moving the caret, switching controls, or using unusual keyboard layouts can cause the tracked prefix to differ from actual text. The overlay is not native inline text. Ranking is heuristic, not a trained generative AI model or a calibrated confidence score. The project is experimental and needs Windows integration testing.
 
+
+
+### Live Word Suggestions
+
+Real-time word completion designed to improve typing speed and productivity.
+
+
+
+https://github.com/user-attachments/assets/a0aa925f-6a03-4703-ad45-ae6e7e00762e
+
+
+
+
+### Settings & Customization
+
+Explore the customizable interface, prediction settings, appearance, personal vocabulary and user profiles.
+
+https://github.com/user-attachments/assets/3d71b844-521e-4e2a-bdf6-788a649c6677
+
+i tap tab or clic to confirm the suggestion
+---
