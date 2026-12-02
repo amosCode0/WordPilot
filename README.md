@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/a0aa925f-6a03-4703-ad45-ae6e7e00762e
 
 Explore the customizable interface, prediction settings, appearance, personal vocabulary and user profiles.
 
-https://github.com/user-attachments/assets/3d71b844-521e-4e2a-bdf6-788a649c6677
+https://github.com/user-attachments/assets/cffd7aeb-a88c-4f85-95a2-04992a719eb3
 
-i tap, tab or click to confirm the suggestion
+i tap, tab or click to confirm the suggestions.
 ---
