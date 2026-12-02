@@ -75,7 +75,7 @@ Press Tab, or click to confirm suggestions.
 
 <div align="center">
 
-**WordPilot — Your words. One step ahead.**
+**WordPilot**
 
 Developed by [amosCode0](https://github.com/amosCode0)
 
